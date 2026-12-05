@@ -1,0 +1,7 @@
+model,evaluated_on,threshold,rows,positives,roc_auc,pr_auc,precision,recall,f1,precision_at_10,flagged
+Logistic Regression,mid-tier (25th-75th),0.911,993,24,0.977,0.558,0.6,0.375,0.462,0.4,15
+Logistic Regression,all eligible,0.911,1508,41,0.964,0.575,0.68,0.415,0.515,0.575,25
+Random Forest,mid-tier (25th-75th),0.437,993,24,0.97,0.498,0.409,0.375,0.391,0.375,22
+Random Forest,all eligible,0.437,1508,41,0.961,0.528,0.45,0.439,0.444,0.475,40
+Gradient Boosting,mid-tier (25th-75th),0.829,993,24,0.976,0.594,0.395,0.625,0.484,0.4,38
+Gradient Boosting,all eligible,0.829,1508,41,0.959,0.559,0.379,0.61,0.467,0.5,66

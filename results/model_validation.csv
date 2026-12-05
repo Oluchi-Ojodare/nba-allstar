@@ -1,0 +1,22 @@
+model,C,val_pr_auc,val_roc_auc,n_estimators,max_depth,min_samples_leaf,learning_rate
+Logistic Regression,0.01,0.5471,0.9528,,,,
+Logistic Regression,0.03,0.5359,0.9532,,,,
+Logistic Regression,0.1,0.5205,0.9529,,,,
+Logistic Regression,0.3,0.4949,0.9526,,,,
+Logistic Regression,1.0,0.4797,0.9518,,,,
+Random Forest,,0.4701,0.9409,500.0,4.0,5.0,
+Random Forest,,0.487,0.9419,500.0,4.0,20.0,
+Random Forest,,0.4934,0.9472,500.0,6.0,5.0,
+Random Forest,,0.4926,0.9469,500.0,6.0,20.0,
+Random Forest,,0.4994,0.9517,500.0,10.0,5.0,
+Random Forest,,0.5125,0.9505,500.0,10.0,20.0,
+Random Forest,,0.5143,0.9506,500.0,,5.0,
+Random Forest,,0.5139,0.9507,500.0,,20.0,
+Gradient Boosting,,0.4935,0.9448,100.0,2.0,,0.03
+Gradient Boosting,,0.5062,0.9506,300.0,2.0,,0.03
+Gradient Boosting,,0.449,0.9458,100.0,3.0,,0.03
+Gradient Boosting,,0.458,0.9419,300.0,3.0,,0.03
+Gradient Boosting,,0.4607,0.9476,100.0,2.0,,0.1
+Gradient Boosting,,0.4497,0.9395,300.0,2.0,,0.1
+Gradient Boosting,,0.4405,0.944,100.0,3.0,,0.1
+Gradient Boosting,,0.3732,0.9237,300.0,3.0,,0.1
