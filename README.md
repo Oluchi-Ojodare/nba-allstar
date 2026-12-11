@@ -4,6 +4,8 @@
 
 **[Try the live app](https://nba-allstar.streamlit.app/)**
 
+<p align="center"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/Oluchi-Ojodare/main/assets/nba_app.png" alt="The Emerging Players page of the live app, ranking mid-tier-salary players by predicted score" width="75%"></p>
+
 Which NBA players who have never been All-Stars, and who are paid between the 25th and 75th salary percentiles, will earn their **first All-Star selection in the next two seasons**? This repository holds the full analysis notebook, its results and data, and a Streamlit app that lets you explore the predictions.
 
 ## Repository contents
