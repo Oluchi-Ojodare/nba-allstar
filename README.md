@@ -8,13 +8,11 @@ Which NBA players who have never been All-Stars, and who are paid between the 25
 
 ## Repository contents
 
-| Path | What it is |
+| Location | What it is |
 |---|---|
-| `notebook/NBA_First_Time_AllStar_Prediction.ipynb` | The complete analysis in one notebook: data download, cleaning and merging, feasibility audit, model training and tuning, test evaluation, SHAP, walk-forward backtest, salary analysis, and saving the model with joblib. Runs top to bottom in Google Colab (Runtime → Run all, about 5–8 minutes). |
-| `notebook/NBA_First_Time_AllStar_Prediction_with_outputs.ipynb` | The same notebook, already run, with every table and chart shown |
+| `notebook/` | The complete analysis in one notebook: data download, cleaning and merging, feasibility audit, model training and tuning, test evaluation, SHAP, walk-forward backtest, salary analysis, and saving the model with joblib. There are two copies. One runs top to bottom in Google Colab (Runtime → Run all, about 5–8 minutes). The `_with_outputs` copy has already been run, with every table and chart shown. |
 | `results/` | Test metrics, the full validation grid, test-set predictions, SHAP plots and feasibility audit tables |
-| `data/raw/` | The six source CSVs as downloaded (Basketball-Reference and salary data) |
-| `data/processed/player_seasons.csv` | The modeling table: one row per player per season, 2000–2024 |
+| `data/` | `raw/` holds the six source CSVs as downloaded (Basketball-Reference and salary data). `processed/player_seasons.csv` is the modeling table: one row per player per season, 2000–2024. |
 | `streamlit_app.py`, `nba_model.joblib` | The Streamlit app and the saved model bundle it loads |
 | `pyproject.toml`, `uv.lock` | App dependencies (managed with uv) |
 
